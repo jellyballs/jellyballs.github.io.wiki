@@ -24,5 +24,3 @@ The features include:
 * Interactive code page of 256 Jelly characters
 
 ![Jelly Balls](https://jellyballs.github.io/images/codepage.png)
-
-### Give it a try: [https://jellyballs.github.io](https://jellyballs.github.io)

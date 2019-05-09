@@ -7,15 +7,20 @@ The features include:
 * Command palette with all atoms and syntax characters organized by type
 * Online parser recognizing literals and 2-byte atoms in the code
 * Direct links for transferring the code into TIO or another Jelly Balls session
+* Automatic hints
+
 ![Jelly Balls](https://jellyballs.github.io/images/palette.png)
 
-* Interactive code page of 256 Jelly characters
-![Jelly Balls](https://jellyballs.github.io/images/codepage.png)
-
 * Code report showing description of every step
+
 ![Jelly Balls](https://jellyballs.github.io/images/ballreport.png)
 
 * Recipes page with Jelly examples
+
 ![Jelly Balls](https://jellyballs.github.io/images/recipes.png)
+
+* Interactive code page of 256 Jelly characters
+
+![Jelly Balls](https://jellyballs.github.io/images/codepage.png)
 
 ### Give it a try [https://jellyballs.github.io](https://jellyballs.github.io)

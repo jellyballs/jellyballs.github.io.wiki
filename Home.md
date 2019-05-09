@@ -9,6 +9,8 @@ The features include:
 * Direct links for transferring the code into TIO or another Jelly Balls session
 * Automatic hints
 
+### Give it a try: [https://jellyballs.github.io](https://jellyballs.github.io)
+
 ![Jelly Balls](https://jellyballs.github.io/images/palette.png)
 
 * Code report showing description of every step
@@ -23,4 +25,4 @@ The features include:
 
 ![Jelly Balls](https://jellyballs.github.io/images/codepage.png)
 
-### Give it a try [https://jellyballs.github.io](https://jellyballs.github.io)
+### Give it a try: [https://jellyballs.github.io](https://jellyballs.github.io)

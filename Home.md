@@ -6,6 +6,7 @@ The features include:
 
 * Command palette with all atoms and syntax characters organized by type
 * Online parser recognizing literals and 2-byte atoms in the code
+* Simplified in-browser Jelly interpreter to run your Jelly code on the webpage in javascript
 * Direct links for transferring the code into TIO or another Jelly Balls session
 * Automatic hints
 * Optimised for mobile devices
@@ -13,6 +14,10 @@ The features include:
 ### Give it a try: [https://jellyballs.github.io](https://jellyballs.github.io)
 
 ![Jelly Balls](https://jellyballs.github.io/images/palette.png)
+
+* Detailed trace report showing arguments and results of every executed step
+
+![Jelly Balls](https://jellyballs.github.io/images/tracereport.png)
 
 * Code report showing description of every step
 
